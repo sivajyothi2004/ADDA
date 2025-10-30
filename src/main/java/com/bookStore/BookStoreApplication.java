@@ -11,3 +11,5 @@ public class BookStoreApplication {
 	}
 
 }
+
+//spring.datasource.url=jdbc:mysql://localhost:3306/book?serverTimezone=UTC
